@@ -12,7 +12,7 @@ Welcome to the morning2kim-intro wiki!
 - MBTI
 - 스타일(성격)
 
-[ 취미 소개 ] 
+[ 취미 소개 ] aaa
 - 취미명
 - 취미 이미지 
 - 취미 설명?
